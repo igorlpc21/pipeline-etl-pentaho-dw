@@ -249,4 +249,5 @@ Francisco Igor Monteiro Silva
 
 - GitHub: [igorlpc21](https://github.com/igorlpc21)
 - Medium: [igorl-analistadedados.medium.com](https://igorl-analistadedados.medium.com/)
+- LinkedIn: [linkedin.com/in/igor-analistadedados](https://www.linkedin.com/in/igor-analistadedados) 
 
